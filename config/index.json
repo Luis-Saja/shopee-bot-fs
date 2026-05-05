@@ -1,0 +1,19 @@
+{
+    "session": "",
+    "url": "",
+    "variation": [],
+    "chromedriver": "",
+    "options": [],
+    "autoCheckout": true,
+    "autoOrder": false,
+    "modules": [
+        "progress",
+        "inquirer",
+        "undetected-chromedriver",
+        "setuptools",
+        "blinker==1.7.0",
+        "colorama",
+        "requests"
+    ],
+    "platform": ""
+}

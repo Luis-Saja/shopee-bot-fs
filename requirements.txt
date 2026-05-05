@@ -1,0 +1,8 @@
+progress
+inquirer
+selenium>=4.15.0
+undetected-chromedriver>=3.5.5
+setuptools
+colorama
+requests
+blinker==1.7.0
