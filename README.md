@@ -1,4 +1,4 @@
-# Shopee Flash Sale Bot (Updated 2025)
+# Shopee Flash Sale Bot
 
 Bot otomatis untuk membeli item Flash Sale di Shopee Web (shopee.co.id) menggunakan Python + Selenium.
 
